@@ -1964,6 +1964,9 @@ section {
 .bp-cta   { grid-column: span 2; grid-row: span 1; background: #facc15; border-color: #facc15; padding: 1.25rem 1.5rem; flex-direction: row; align-items: center; justify-content: space-between; }
 .bp-cta:hover { background: #fde047; border-color: #fde047; box-shadow: 0 12px 40px rgba(250,204,21,0.25); transform: translateY(-3px); }
 
+/* Birthday Surprise: pinned under Element 9 (col 4, row 3) on desktop */
+.bp-birthday { grid-column: 4; grid-row: 3; }
+
 /* Tablet: 2 columns */
 @media (max-width: 900px) {
     .bp-grid {
@@ -1977,6 +1980,7 @@ section {
     .bp-stack { grid-column: span 1; grid-row: span 1; }
     .bp-tall  { grid-column: span 1; grid-row: span 2; }
     .bp-cta   { grid-column: span 2; grid-row: span 1; }
+    .bp-birthday { grid-column: unset; grid-row: unset; }
 }
 
 /* Mobile: 2 columns, tighter rows */
@@ -1992,6 +1996,7 @@ section {
     .bp-stack { grid-column: span 1; grid-row: span 1; }
     .bp-tall  { grid-column: span 1; grid-row: span 2; }
     .bp-cta   { grid-column: span 2; grid-row: span 1; padding: 1rem 1.1rem; }
+    .bp-birthday { grid-column: unset; grid-row: unset; }
 }
 
 /* =====================
