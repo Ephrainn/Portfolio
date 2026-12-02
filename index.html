@@ -351,7 +351,8 @@
       { id:1, title:"GTVote", category:"VOTING SYSTEM", description:"Secure online voting platform for student elections and corporate governance.", tags:["HTML","CSS","JS"], image:"https://images.unsplash.com/photo-1494172961521-33799ddd43a5?auto=format&fit=crop&q=80&w=800", link:"http://gtvot3.alwaysdata.net/" },
       { id:2, title:"Lebanon Mountain Restaurant", category:"RESTAURANT", description:"Accra's favourite Lebanese spot — shawarmas, mixed grills, hummus & more, made fresh daily.", tags:["HTML","CSS","JS"], image:"https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=600", link:"https://lebanon-mountain-restaurant.vercel.app/" },
       { id:3, title:"Element 9", category:"E-COMMERCE", description:"Premium sneaker store in Ghana with online booking.", tags:["React","Vercel"], image:"https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&q=80&w=600", link:"https://element9.vercel.app/" },
-      { id:4, title:"VoicePawa", category:"MUSIC DISTRO", description:"Digital music distribution to 35+ countries worldwide.", tags:["React","JS"], image:"https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=600", link:"https://voicepawa.vercel.app/" }
+      { id:4, title:"VoicePawa", category:"MUSIC DISTRO", description:"Digital music distribution to 35+ countries worldwide.", tags:["React","JS"], image:"https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=600", link:"https://voicepawa.vercel.app/" },
+      { id:5, title:"Birthday Surprise", category:"GREETING", description:"Create a personalised birthday celebration they'll never forget.", tags:["HTML","CSS","JS"], image:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=600", link:"https://birthday-mezzage.vercel.app/" }
     ];
 
     const Tag = ({label}) => (
@@ -435,6 +436,20 @@
               <div className="flex gap-1 mt-1.5 flex-wrap">{projects[2].tags.map(t=><Tag key={t} label={t}/>)}</div>
             </div>
             <div className="absolute top-3 right-3 w-7 h-7 rounded-full bg-white/10 border border-white/20 flex items-center justify-center transition-all group-hover:bg-orange-500 group-hover:border-orange-500">
+              <ExternalLink size={11} className="text-white"/>
+            </div>
+          </a>
+
+          {/* Birthday Surprise */}
+          <a href={projects[4].link} target="_blank" rel="noreferrer" className="bp-mini group">
+            <img src={projects[4].image} className="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-60 transition-opacity duration-500" alt=""/>
+            <div className="absolute inset-0" style={{background:'linear-gradient(to top,rgba(2,6,23,0.92) 0%,transparent 100%)'}}/>
+            <div className="absolute inset-0 p-4 flex flex-col justify-end">
+              <p className="text-[8px] font-black uppercase tracking-widest text-pink-400 mb-0.5">{projects[4].category}</p>
+              <h3 className="font-black text-sm tracking-tight text-white leading-tight">{projects[4].title}</h3>
+              <div className="flex gap-1 mt-1.5 flex-wrap">{projects[4].tags.map(t=><Tag key={t} label={t}/>)}</div>
+            </div>
+            <div className="absolute top-3 right-3 w-7 h-7 rounded-full bg-white/10 border border-white/20 flex items-center justify-center transition-all group-hover:bg-pink-500 group-hover:border-pink-500">
               <ExternalLink size={11} className="text-white"/>
             </div>
           </a>
